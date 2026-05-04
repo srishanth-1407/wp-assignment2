@@ -1,0 +1,85 @@
+/* basic styles for employee management */
+
+body {
+  background-color: #f5f5f5;
+  font-family: Arial, sans-serif;
+}
+
+.container {
+  max-width: 900px;
+  margin: 0 auto;
+  padding: 20px;
+}
+
+h2 {
+  text-align: center;
+  margin-bottom: 20px;
+  color: #333;
+}
+
+.form-section {
+  background: white;
+  padding: 20px;
+  border: 1px solid #ddd;
+  margin-bottom: 20px;
+  border-radius: 5px;
+}
+
+.form-section h4 {
+  margin-bottom: 15px;
+}
+
+table {
+  width: 100%;
+}
+
+th {
+  background-color: #343a40;
+  color: white;
+}
+
+.btn {
+  margin-right: 5px;
+}
+
+.msg {
+  text-align: center;
+  color: green;
+  font-weight: bold;
+  margin-bottom: 10px;
+}
+
+.err-msg {
+  text-align: center;
+  color: red;
+  font-weight: bold;
+  margin-bottom: 10px;
+}
+
+.confirm-box {
+  position: fixed;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  background: rgba(0,0,0,0.5);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.confirm-inner {
+  background: white;
+  padding: 30px;
+  border-radius: 5px;
+  text-align: center;
+}
+
+.confirm-inner p {
+  font-size: 18px;
+  margin-bottom: 15px;
+}
+
+.confirm-inner button {
+  margin: 0 5px;
+}
